@@ -18,7 +18,7 @@ jobs:
         id: metadata
       # A merge with GITHUB_TOKEN does not start the CI on main, so a GitHub App token enables auto-merge.
       # Updates of GitHub Actions change workflow files, which needs the workflows permission.
-      - uses: actions/create-github-app-token@v3.3.0
+      - uses: actions/create-github-app-token@v3.4.0
         id: token
         if: steps.metadata.outputs.update-type == 'version-update:semver-patch' || steps.metadata.outputs.update-type == 'version-update:semver-minor'
         with:
